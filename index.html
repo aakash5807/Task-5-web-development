@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>TechStore</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>TechStore</h1>
+  <div class="cart">🛒 Cart: <span id="cartCount">0</span></div>
+</header>
+
+<div class="controls">
+  <input type="text" id="search" placeholder="Search product..." onkeyup="searchProduct()">
+
+  <select onchange="filterCategory(this.value)">
+    <option value="all">All Categories</option>
+    <option value="mobile">Mobile</option>
+    <option value="laptop">Laptop</option>
+    <option value="accessory">Accessory</option>
+  </select>
+
+  <select onchange="sortProducts(this.value)">
+    <option value="">Sort by Price</option>
+    <option value="low">Low to High</option>
+    <option value="high">High to Low</option>
+  </select>
+</div>
+
+<div class="products" id="products"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
